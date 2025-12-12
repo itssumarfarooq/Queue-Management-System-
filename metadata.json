@@ -1,0 +1,5 @@
+{
+  "name": "NADRA Q-Flow (MVP)",
+  "description": "A smart token and queue management system with real-time updates, SMS reminders, and bilingual (Urdu/English) support for citizens, staff, and admins.",
+  "requestFramePermissions": []
+}
